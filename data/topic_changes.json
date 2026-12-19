@@ -1,6 +1,26 @@
 {
  "changes": [
   {
+   "detected_at": "2026-12-19T13:46:38+00:00",
+   "topic": "meetings",
+   "type": "removed",
+   "item_key": "cp-20291-d3ec1-4147-1",
+   "title": "全民健康保險醫療服務給付項目及支付標準共同擬訂會議115年第2次會議紀錄實錄",
+   "url": "https://www.nhi.gov.tw/ch/cp-20291-d3ec1-4147-1.html",
+   "date": null,
+   "detail": {}
+  },
+  {
+   "detected_at": "2026-12-19T13:46:38+00:00",
+   "topic": "meetings",
+   "type": "removed",
+   "item_key": "cp-19797-aa6db-4147-1",
+   "title": "全民健康保險醫療服務給付項目及支付標準共同擬訂會議115年第1次會議紀錄實錄",
+   "url": "https://www.nhi.gov.tw/ch/cp-19797-aa6db-4147-1.html",
+   "date": null,
+   "detail": {}
+  },
+  {
    "detected_at": "2026-11-21T15:48:14+00:00",
    "topic": "meetings",
    "type": "files_changed",
